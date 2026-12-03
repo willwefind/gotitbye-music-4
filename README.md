@@ -16,4 +16,6 @@ GOT IT, BYE 的 12 月 EP《No Year Ends at Midnight》，六首。封面 `cover
 - `node/ny-midnight/`：陆嘉言角色卡里视觉小说片段「零点那一秒」的图（背景 jpg、立绘和头像 webp、星星 png），`voice/` 里是陆嘉言的配音，编号＝第几幕-第几行。
 - `chibi/`：卡里小小陆点他时偶尔冒出来的撒娇配音，九段。
 
-一共约 40 MB，jsDelivr 上限 50 MB，还剩十来 MB。
+- `card/`：陆嘉言角色卡主页的图和字体（`home/`、`font/`）、小小陆和小手机的图（`pocket/`）。文件名是内容的 sha1，卡里只写地址，卡就不用把图整张装进去。
+
+一共约 42 MB，jsDelivr 上限 50 MB，还剩八 MB 左右。

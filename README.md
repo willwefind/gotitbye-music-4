@@ -11,4 +11,9 @@ GOT IT, BYE 的 12 月 EP《No Year Ends at Midnight》，六首。封面 `cover
 5. See You on the Other Side
 6. January Sounds Like This
 
-约 35 MB，jsDelivr 上限 50 MB，还能再放两三首。
+另外两个文件夹（2026-12-04 加）：
+
+- `node/ny-midnight/`：陆嘉言角色卡里视觉小说片段「零点那一秒」的图（背景 jpg、立绘和头像 webp、星星 png），`voice/` 里是陆嘉言的配音，编号＝第几幕-第几行。
+- `chibi/`：卡里小小陆点他时偶尔冒出来的撒娇配音，九段。
+
+一共约 40 MB，jsDelivr 上限 50 MB，还剩十来 MB。

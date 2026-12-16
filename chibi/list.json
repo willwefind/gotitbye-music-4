@@ -1,5 +1,5 @@
 {
-  "note": "小小陆点他时冒出来的撒娇（陆嘉言角色卡）。加语音：把 mp3 放进这个文件夹，再在下面加一行文件名。文件名只用字母、数字、下划线、连字符。",
+  "note": "小小陆点他时冒出来的撒娇（陆嘉言角色卡，v4.8 起读这份）。加语音：把 mp3 放进这个文件夹，再在下面加一行文件名。文件名只用字母、数字、下划线、连字符。只写文件名的算成年恋人口吻（少年时期不放）；写成 {\"file\": \"x.mp3\", \"stage\": \"teen\"} 是十几岁的他（少年时期也放），stage 是 grown 的是成年但不是恋人口吻。",
   "voices": [
     "sajiao_01.mp3",
     "sajiao_02.mp3",
@@ -9,6 +9,26 @@
     "sajiao_06.mp3",
     "sajiao_07.mp3",
     "sajiao_08.mp3",
-    "sajiao_09.mp3"
+    "sajiao_09.mp3",
+    "sajiao_10.mp3",
+    "sajiao_11.mp3",
+    "sajiao_12.mp3",
+    "sajiao_13.mp3",
+    "sajiao_14.mp3",
+    "sajiao_15.mp3",
+    "sajiao_16.mp3",
+    "sajiao_17.mp3",
+    {
+      "file": "story_oliver.mp3",
+      "stage": "grown"
+    },
+    {
+      "file": "anime_favorites.mp3",
+      "stage": "grown"
+    },
+    {
+      "file": "shanghai_dinner.mp3",
+      "stage": "teen"
+    }
   ]
 }
